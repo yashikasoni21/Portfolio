@@ -1,0 +1,329 @@
+/* ======================
+   GOOGLE FONT
+====================== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap');
+
+/* ======================
+   RESET
+====================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ======================
+   VARIABLES
+====================== */
+:root {
+  --bg: #f7f3ef;
+  --bg-alt: #efe6dd;
+  --text: #2b2623;
+  --muted: #6f6762;
+  --accent: #7a1f2b;
+  --card: #ffffff;
+
+  --bg-dark: #181513;
+  --bg-alt-dark: #221d1a;
+  --text-dark: #f5f3f1;
+  --muted-dark: #b9b3ae;
+  --card-dark: #26211e;
+}
+
+/* ======================
+   BODY
+====================== */
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s, color 0.3s;
+}
+
+body.dark {
+  background: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+/* ======================
+   NAVBAR
+====================== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+.text{
+  height: 700px;
+  width: 40%;
+  /* border: 1px solid black; */
+  margin-left: 150px;
+  
+}
+.image{
+  height: 600px;
+  width: 40%;
+  /* border: 1px solid black; */
+}
+.image img {
+  width: 80%;
+  height: auto;
+  display: block;
+  margin: auto;
+}
+
+
+
+.about{
+  display: flex;
+  gap: 40px;
+  margin-top: 5%;
+}
+
+nav a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+.toggle {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* ======================
+   SECTIONS
+====================== */
+section {
+  padding: 90px 8%;
+}
+
+.section-alt {
+  background: var(--bg-alt);
+}
+
+body.dark .section-alt {
+  background: var(--bg-alt-dark);
+}
+
+/* ======================
+   HEADINGS
+====================== */
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+}
+
+h1 {
+  font-size: 56px;
+  /* margin-bottom: 20px; */
+  margin-top: 60px;
+  
+}
+
+h2 {
+  font-size: 38px;
+  margin-bottom: 25px;
+}
+
+p {
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+body.dark p {
+  color: var(--muted-dark);
+}
+
+/* ======================
+   BUTTONS
+====================== */
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn.secondary {
+  background: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.gap{
+  gap: 20px;
+}
+
+/* ======================
+   CARDS
+====================== */
+.card {
+  background: var(--card);
+  padding: 28px;
+  border-radius: 14px;
+  transition: transform 0.3s;
+}
+
+body.dark .card {
+  background: var(--card-dark);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+/* ======================
+   GRID
+====================== */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+/* ======================
+   FOOTER
+====================== */
+.footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: var(--bg-color);
+}
+
+.social-links {
+    margin-bottom: 10px;
+}
+
+.social-links a {
+    margin: 0 12px;
+    font-size: 22px;
+    color: var(--text-color);
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #8b1d2c; /* aapke button color ke match me */
+    transform: translateY(-3px);
+}
+
+
+/* ======================
+   RESPONSIVE
+====================== */
+@media (max-width: 900px) {
+  h1 { font-size: 42px; }
+  .grid-2, .grid-3 { grid-template-columns: 1fr; }
+}
+/* ======================
+   CONTACT SECTION
+====================== */
+.contact-section {
+  align-items: center;
+}
+
+.contact-info p {
+  max-width: 420px;
+  margin-top: 15px;
+}
+
+.contact-details {
+  margin-top: 30px;
+}
+
+.contact-details p {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+/* ======================
+   CONTACT FORM
+====================== */
+.contact-form {
+  padding: 40px;
+}
+
+.contact-form h3 {
+  margin-bottom: 25px;
+  font-family: 'Playfair Display', serif;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: 1px solid #d6cfc8;
+  background: transparent;
+  font-size: 15px;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+body.dark .contact-form input,
+body.dark .contact-form textarea {
+  border-color: #3a3430;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(122, 31, 43, 0.15);
+}
+
+.contact-form button {
+  width: 100%;
+  margin-top: 10px;
+}
+.contact-details a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;   
+}
+.grid-2 {
+  gap: 180px; 
+}
+
+.image-box {
+  display: flex;
+  justify-content: flex-end; /* image ko right push karega */
+ }
+
+.image-box img {
+  width: 70%;
+  border-radius: 18px;
+}
+
